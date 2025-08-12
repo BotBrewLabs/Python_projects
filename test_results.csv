@@ -1,0 +1,6 @@
+Original Input,Cleaned URL Stem,Health Check URL,Status,Details
+Ltm::Virtual Server: HA_BB/abcreports.gov_443,https://abcreports.gov,https://abcreports.gov/alive2.html,FAIL,"Error: HTTPSConnectionPool(host='abcreports.gov', port=443): Max retries exceeded with url: /alive2.html (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x7f0778833250>: Failed to resolve 'abcreports.gov' ([Errno -5] No address associated with hostname)""))"
+| Ltm::Pool: HA_BB/abcreports.gov_80,http://abcreports.gov,http://abcreports.gov/alive2.html,FAIL,"Error: HTTPConnectionPool(host='abcreports.gov', port=80): Max retries exceeded with url: /alive2.html (Caused by NameResolutionError(""<urllib3.connection.HTTPConnection object at 0x7f0778832e90>: Failed to resolve 'abcreports.gov' ([Errno -5] No address associated with hostname)""))"
+| Ltm::Node: HA_BB/nrcfart0004(10.101.22.01%),N/A,N/A,SKIPPED,Could not extract valid URL stem from input
+| Ltm::Pool Member: HA_BB/nrcfart0004:80,N/A,N/A,SKIPPED,Could not extract valid URL stem from input
+Ltm::Node: HA_BB/nrcfart0004(10.101.22.02%),N/A,N/A,SKIPPED,Could not extract valid URL stem from input

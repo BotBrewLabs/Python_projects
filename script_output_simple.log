@@ -1,1 +1,5 @@
-Results saved to /workspace/test_results.xlsx
+Input path: /workspace/test_input.txt
+Output Excel filename: /workspace/test_results.csv
+Checking if file exists: /workspace/test_input.txt
+Extracted 5 URL Stems from local file.
+Results saved to /workspace/test_results.csv
